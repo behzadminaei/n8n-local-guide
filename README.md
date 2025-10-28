@@ -42,11 +42,22 @@ npx n8n
 npx n8n start --tunnel
 ```
 
-**Stop:** `Ctrl + C`  
-**Remove program cache only:** `npm cache clean --force`  
+**Stop:** `Ctrl + C`
+
+**Remove program cache only:**
+```bash
+npm cache clean --force
+```
+
 **Wipe all n8n data (irreversible):**
-- macOS/Linux: `rm -rf ~/.n8n`
-- Windows (PowerShell): `Remove-Item -Recurse -Force $env:USERPROFILE\.n8n`
+- macOS/Linux:
+  ```bash
+  rm -rf ~/.n8n
+  ```
+- Windows (PowerShell):
+  ```bash
+  Remove-Item -Recurse -Force $env:USERPROFILE\.n8n
+  ```
 
 ---
 
