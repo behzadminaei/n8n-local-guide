@@ -89,12 +89,19 @@ n8n
   $env:N8N_PORT=5680; n8n
   ```
 
-**Update / Uninstall:**
+**Update:**
 ```bash
 npm update -g n8n
+```
+
+**Remove program cache only:**
+```bash
+npm cache clean --force
+```
+**Uninstall:**
+```bash
 npm uninstall -g n8n
 ```
-(Optionally remove data as shown in Method 1.)
 
 ---
 
